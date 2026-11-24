@@ -1,0 +1,8 @@
+{
+  "name": "TaskFlow",
+  "description": "Smart To-Do Management and Productivity Application powered by Supabase Auth, PostgreSQL, Calendar scheduling, and Analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
